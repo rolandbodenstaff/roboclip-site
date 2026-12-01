@@ -109,7 +109,9 @@
         <p>Downloaded models, runtime caches and diagnostic logs are kept in per-user storage. RoboClip keeps a local unexpected-exit notice containing incident/time, model identifier and exit code; it does not add clipboard or prompt text to that notice. The optional benchmark uses a fixed example and shows timing, throughput and memory measurements. Model files, benchmark results and exit notices are excluded from settings backups; the selected model and residency preferences can be included.</p>
         <p>
           Requests normally contain the prompt, clipboard text, selected model, and
-          generation settings. The provider also receives ordinary internet connection
+          generation settings. Starting in RoboClip 1.1, generation settings can include an
+          output token limit calculated on your device from the action and source text.
+          The provider also receives ordinary internet connection
           information such as your IP address. Provider processing is governed by your
           agreement with that provider and its privacy terms:
         </p>

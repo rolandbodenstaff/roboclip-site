@@ -53,6 +53,12 @@
       </section>
 
       <section class="guide-section">
+        <h2>Model and output settings in RoboClip 1.1</h2>
+        <p>RoboClip 1.1 recommends GPT-6 Luna for OpenAI, Gemini 3.5 Flash-Lite for Google Gemini, and Claude Haiku 5.5 for Anthropic Claude. On upgrade, RoboClip switches supported older model choices to the recommended replacement. Models on custom OpenAI-compatible servers retain their selection.</p>
+        <p>RoboClip sets output token limits automatically based on the action and source text. The upgrade clears saved limits once. To set a manual limit, open <strong>Advanced options</strong> in your provider settings or edit an action’s <strong>Provider</strong> tab. ChatGPT plan manages its own output limits.</p>
+      </section>
+
+      <section class="guide-section">
         <h2>Set up reaction GIFs</h2>
         <p>Get an API key from the <a href="https://developers.giphy.com/">GIPHY developer dashboard</a> and save it under <strong>Settings → Providers → GIF</strong>. A GIF action uses your AI provider to generate a short search phrase. RoboClip sends that phrase to GIPHY and loads matching GIFs.</p>
       </section>
