@@ -24,37 +24,28 @@
 
     <main class="guide-main">
       <section class="guide-hero">
-        <p class="eyebrow">Windows preview</p>
         <h1>Dictate into your current app</h1>
         <p class="guide-intro">RoboClip transcribes your speech on your computer and types the result at the active cursor.</p>
       </section>
 
       <section class="guide-section">
-        <h2>Set up and test dictation in 0.17.0</h2>
-        <p>Microsoft Store updates become available after certification.</p>
+        <h2>Set up your microphone</h2>
+        <p>In RoboClip 1.0, choose <strong>Set up Voice</strong> during <a href="actions.html#writing-style">guided setup</a>, or open <strong>Settings → Providers → Voice</strong> later.</p>
         <ol class="tip-list">
-          <li>Open <strong>Settings → Providers → Voice</strong> and select <strong>Download voice model</strong>. Voxtral Realtime is a one-time download of about 3.1 GB.</li>
+          <li>Select <strong>Download voice model</strong>. Allow about 3.1 GB for the one-time download.</li>
           <li>Choose a <strong>Microphone</strong>. <strong>Windows default</strong> follows your system input. If you reconnect a microphone, select <strong>Refresh microphones</strong>.</li>
           <li>Select <strong>Test dictation</strong> and review the transcript in Voice before using the shortcut in another app. You can mix Dutch and English in the same recording.</li>
         </ol>
-        <p>RoboClip streams microphone audio to its bundled audio.cpp service on your computer. It uses a Vulkan-compatible GPU when available and falls back to the CPU. Voice has its own Preview label and status under Configured providers.</p>
-        <h3>Using 0.16.2 or earlier</h3>
-        <p>Choose a speech model in Voice settings. The 0.16.2 picker recommends Whisper Base and Whisper Turbo. The screenshot shows the 0.16.2 settings.</p>
-        <figure class="guide-screenshot">
-          <img src="assets/voice.webp" width="1440" height="810" loading="lazy" alt="RoboClip Voice settings showing the microphone picker, language, and test dictation controls." />
-          <figcaption><a href="assets/voice.webp">View the full-size Voice screenshot</a></figcaption>
-        </figure>
-        <p>Microphone selection is available in RoboClip 0.16.0 and later. Your choice stays on this computer.</p>
+        <p>Dictation runs on your computer. Your microphone choice stays on this device.</p>
       </section>
 
       <section class="guide-section">
         <h2>Use the global shortcut</h2>
         <p>Choose push to talk or press once to start and again to stop. Place your cursor where the transcript should go, then use the shortcut shown in Voice settings.</p>
-        <p>In 0.17.0, push-to-talk keeps listening for up to half a second after you release the shortcut so it can capture your last word.</p>
+        <p>Push-to-talk keeps listening for up to half a second after you release the shortcut so it can capture your last word.</p>
         <ul class="tip-list">
           <li>A <strong>microphone</strong> shows that RoboClip is listening.</li>
           <li>A <strong>document</strong> shows that it is transcribing.</li>
-          <li>In 0.16.0–0.16.2, a <strong>pencil</strong> shows when the optional On-device AI cleanup is running.</li>
         </ul>
         <p>The icons remain visible when Windows animations are disabled.</p>
       </section>
@@ -65,7 +56,7 @@
         <img src="icon.svg" width="32" height="32" alt="" />
         <span>RoboClip</span>
       </div>
-      <p>AI and local clipboard actions for Windows.</p>
+      <p>Dictation and AI writing for Windows.</p>
       <div class="footer-links">
         <a href="./">Home</a>
         <a href="actions.html">Actions</a>

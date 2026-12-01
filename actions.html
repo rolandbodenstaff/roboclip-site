@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#203936" />
     <meta
       name="description"
-      content="A simple guide to creating AI actions and local clipboard tools in RoboClip."
+      content="Set up your writing style, translate copied text, and build reusable actions in RoboClip."
     />
     <title>Build actions — RoboClip</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
@@ -20,18 +20,28 @@
       </a>
       <nav aria-label="Primary navigation">
         <a href="./">Home</a>
-        <a class="nav-secondary" href="./#features">Features</a>
+        <a href="voice.html">Dictation</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </header>
 
     <main class="guide-main">
       <section class="guide-hero">
-        <p class="eyebrow">RoboClip actions</p>
-        <h1>Build actions around the work you repeat.</h1>
+        <h1>Rewrite and translate copied text</h1>
         <p class="guide-intro">
-          An action turns the text on your clipboard into a repeatable workflow. Start with a simple prompt or choose a local tool, then run it from the popup whenever you need it.
+          Use a saved action to rewrite a message or translate a paragraph. Review the result and continue working in the app you already have open.
         </p>
+      </section>
+
+      <section class="guide-section" id="writing-style">
+        <h2>Set up your writing style</h2>
+        <p>Guided setup is part of RoboClip 1.0. New installations offer it automatically. You can also open it under <strong>Settings → General → Writing style</strong>.</p>
+        <ol class="tip-list">
+          <li>Connect an AI service or set up AI on this computer.</li>
+          <li>Choose how much to change and how the rewrite should sound. Switch between English and Dutch to see how those choices affect the example.</li>
+          <li>Save <strong>Rewrite in my style</strong>. Run it from Actions and edit it whenever you want.</li>
+          <li>On Windows, choose whether to <a href="voice.html">set up dictation</a> before you finish.</li>
+        </ol>
       </section>
 
       <section class="guide-section" aria-labelledby="run-action-title">
@@ -41,24 +51,21 @@
           <img src="assets/actions.webp" width="1366" height="768" loading="lazy" alt="RoboClip Actions page showing the run sequence and separate Start key and Follow-up key columns." />
           <figcaption><a href="assets/actions.webp">View the full-size Actions screenshot</a></figcaption>
         </figure>
-        <p>The updated Actions page and editor are available in RoboClip 0.16.0 and later. Microsoft Store updates follow certification.</p>
+
       </section>
 
       <section class="guide-section">
-        <h2>Start in three steps.</h2>
+        <h2>Create a reusable action</h2>
         <div class="guide-grid">
           <article class="guide-card">
-            <span class="step-number">01</span>
             <h3>Add an action</h3>
             <p>Open Actions in RoboClip and select <strong>Add action</strong>.</p>
           </article>
           <article class="guide-card">
-            <span class="step-number">02</span>
             <h3>Choose how it runs</h3>
-            <p>Use an AI action for a reusable prompt, or a local tool for an on-device transformation.</p>
+            <p>Choose an AI action and enter the instruction to reuse.</p>
           </article>
           <article class="guide-card">
-            <span class="step-number">03</span>
             <h3>Name and save it</h3>
             <p>Give it a clear name and save. Use <strong>Usage</strong> to choose when it appears in the popup and assign an optional global shortcut.</p>
           </article>
@@ -66,7 +73,7 @@
       </section>
 
       <section class="guide-section">
-        <h2>AI actions and local tools.</h2>
+        <h2>Use a prompt or a local tool</h2>
         <p>Both start with your clipboard, but they process it differently.</p>
         <div class="action-types">
           <article class="action-type">
@@ -95,7 +102,8 @@ Keep the meaning and return only the rewritten text.
       </section>
 
       <section class="guide-section" id="follow-up-actions">
-        <h2>Refine a result with your own actions.</h2>
+        <h2>Refine a result with follow-ups</h2>
+        <p>After a text action, use <strong>Translate</strong> or <strong>Find reaction GIF</strong> on the current result. GIF search requires <a href="providers.html">GIPHY setup</a>. Use <strong>Back</strong> to return to the text.</p>
         <p>In <strong>Usage</strong>, set <strong>Show this action</strong> to <strong>As a follow-up</strong> or <strong>At start and as a follow-up</strong>. You can then run the action below an AI text result. Try a <strong>Shorter</strong> action:</p>
         <div class="action-example" aria-label="Example follow-up template">
           <pre><code>Make this text shorter while preserving its meaning:
@@ -104,7 +112,7 @@ Keep the meaning and return only the rewritten text.
         </div>
         <p><code>{{result}}</code> uses the latest result, including your own edits. <code>{{input}}</code> uses the original clipboard text. When an action runs at start, both use the clipboard. Other template variables still offer their numbered choices.</p>
         <p>Start actions and follow-ups have separate <strong>1&ndash;9</strong> keys. An action available in both places can have a different number in each. Use the arrows in Actions to change the order. Actions after the ninth remain clickable.</p>
-        <p>The result updates in place. You can still copy while the follow-up runs. <strong>Undo last action</strong> restores the previous text and formatting. Actions available only as follow-ups have no global shortcut. Local tools and GIF actions run at start.</p>
+        <p>The result updates in place. You can still copy while the follow-up runs. <strong>Undo last action</strong> restores the previous text and formatting. Actions available only as follow-ups have no global shortcut. Local tools run at start.</p>
       </section>
       <section class="guide-section">
         <h2>Keep actions easy to recognize.</h2>
@@ -127,7 +135,7 @@ Keep the meaning and return only the rewritten text.
         <img src="icon.svg" width="32" height="32" alt="" />
         <span>RoboClip</span>
       </div>
-      <p>AI and local clipboard actions for Windows.</p>
+      <p>Dictation and AI writing for Windows.</p>
       <div class="footer-links">
         <a href="actions.html">Actions</a>
         <a href="privacy.html">Privacy</a>
