@@ -36,18 +36,26 @@
           <li>Choose a <strong>Microphone</strong>. <strong>Windows default</strong> follows your system input. If you reconnect a microphone, select <strong>Refresh microphones</strong>.</li>
           <li>Select <strong>Test dictation</strong> and review the transcript in Voice before using the shortcut in another app. You can mix Dutch and English in the same recording.</li>
         </ol>
-        <p>Dictation runs on your computer. Your microphone choice stays on this device.</p>
+        <p>Transcription runs on your computer, and your microphone choice stays on this device.</p>
       </section>
 
       <section class="guide-section">
         <h2>Use the global shortcut</h2>
         <p>Choose push to talk or press once to start and again to stop. Place your cursor where the transcript should go, then use the shortcut shown in Voice settings.</p>
-        <p>Push-to-talk keeps listening for up to half a second after you release the shortcut so it can capture your last word.</p>
+        <p>Recordings last up to 60 seconds. Keep the text field you want active until the result appears. Press Escape to cancel.</p>
+        <p>In RoboClip 1.2, mint-green bars follow your microphone level. A white wave shows transcription and a lilac wave shows cleanup. The colors remain visible with Windows animations off.</p>
+      </section>
+
+      <section class="guide-section" id="dictation-cleanup">
+        <h2>Clean up a transcript</h2>
+        <p>In RoboClip 1.2, open <strong>Settings → Providers → Voice</strong> and choose a <strong>Dictation cleanup</strong> level.</p>
         <ul class="tip-list">
-          <li>A <strong>microphone</strong> shows that RoboClip is listening.</li>
-          <li>A <strong>document</strong> shows that it is transcribing.</li>
+          <li><strong>Off</strong> is the default and applies your local dictation style.</li>
+          <li><strong>Light</strong> removes obvious repetitions, fillers, and false starts.</li>
+          <li><strong>Medium</strong> can also shorten wordy phrases and smooth awkward sentences.</li>
         </ul>
-        <p>The icons remain visible when Windows animations are disabled.</p>
+        <p>Choose a cleanup provider or use the default text provider. An external provider receives transcript text and editing instructions. Microphone audio stays on your computer.</p>
+        <p>Cleanup waits up to five seconds by default. You can change that under <strong>Maximum cleanup wait</strong>. If cleanup fails or takes too long, RoboClip uses the locally formatted transcript. Use <strong>Test dictation</strong> to compare the original and edited versions in Voice.</p>
       </section>
     </main>
 
